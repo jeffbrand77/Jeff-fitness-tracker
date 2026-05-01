@@ -1,0 +1,1642 @@
+<!DOCTYPE html>
+<!-- saved from url=(0084)file:///C:/Users/jeff.brand/Downloads/jeff_fitness_tracker_v21_performance_plan.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeff's Fitness Tracker V20 Instructions</title>
+<style>
+:root{--plum:#632240;--navy:#081f2c;--gold:#ffbe3d;--bg:#f3f3f5;--line:#d7d7dc;--card:#fff;}
+*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:var(--bg);color:#111}
+header{background:var(--plum);color:#fff;padding:18px 24px}
+header h1{margin:0;font-size:24px} header p{margin:6px 0 0;font-size:14px}
+main{max-width:1250px;margin:18px auto;padding:0 14px 40px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px;box-shadow:0 1px 4px rgba(0,0,0,.05)}.signalBar{border-radius:12px;padding:16px;margin-bottom:16px;border:2px solid var(--line);background:#f8f8fa}.signalMain{font-size:22px;font-weight:800;color:var(--navy)}.signalSub{font-size:14px;margin-top:6px;color:#333}.signalGood{background:#e8f5e9;border-color:#1b7f37}.signalWarn{background:#fff8e1;border-color:#ffbe3d}.signalBad{background:#fff1f1;border-color:#b42318}.signalInfo{background:#eef6ff;border-color:#3778c2}
+h2{margin:0 0 12px;color:var(--plum);font-size:20px} h3{margin:16px 0 8px;color:var(--navy);font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.card{background:#f8f8fa;border:1px solid var(--line);border-radius:10px;padding:11px}
+.metric{font-size:26px;font-weight:700;color:var(--plum)} .small{font-size:12px;color:#555}.time{font-weight:700;color:var(--plum)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px} th{background:var(--navy);color:white;text-align:left;padding:8px;border:1px solid #123447}td{border:1px solid var(--line);padding:7px;vertical-align:middle}
+input,select,textarea{width:100%;padding:6px;border:1px solid #c8c8cc;border-radius:5px;font-size:13px} textarea{min-height:56px}
+label{font-size:13px}.checklist label{display:block;padding:5px 0}.requiredBox{border:2px solid var(--gold);background:#fffdf4}.reqTag{display:inline-block;background:var(--gold);color:#111;padding:2px 6px;border-radius:6px;font-size:11px;font-weight:bold;margin-left:6px}.missing{outline:2px solid #b42318;background:#fff1f1}.rodGroup{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}.rodTile,.presetTile{display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff;color:#111;font-size:14px;font-weight:700;min-width:58px;min-height:44px;text-align:center;cursor:pointer;user-select:none;-webkit-user-select:none}
+.rodTile input,.presetTile input{position:absolute;opacity:0;pointer-events:none}
+.rodTile:has(input:checked),.presetTile:has(input:checked){background:var(--plum);color:#fff;border-color:var(--plum)}
+.rodTile.selected,.presetTile.selected{background:var(--plum);color:#fff;border-color:var(--plum)}.presetWrap{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 6px}.presetLabel{font-size:11px;color:#555;margin-top:2px}.rodTotal{font-weight:bold;color:var(--plum);margin-top:4px}.status{font-weight:bold;font-size:12px}.volumeBox{font-weight:bold;color:var(--plum);font-size:13px}.volumeTrend{font-size:11px;color:#555}.status.up{color:#1b7f37}.status.target{color:#805b00}.status.heavy{color:#b42318}@media(max-width:700px){table{font-size:12px}th,td{padding:5px} .rodGroup,.presetWrap{min-width:165px}.rodBtn,.presetBtn{min-width:52px;padding:9px 10px} select.repSelect{min-width:52px}}
+button{background:var(--plum);color:white;border:0;border-radius:8px;padding:9px 13px;font-weight:700;cursor:pointer}button.secondary{background:var(--navy)}button.warning{background:#8a1c16}
+.btnrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.note{border-left:5px solid var(--gold);background:#fff8e1;border-radius:6px;padding:10px}
+.progressWrap{height:12px;background:#e4e4e8;border-radius:999px;overflow:hidden;margin-top:6px}.progressBar{height:100%;background:var(--plum);width:0%}.good{background:#e8f5e9}#toast{position:fixed;right:16px;bottom:16px;background:var(--navy);color:#fff;padding:12px 14px;border-radius:9px;display:none}
+.chartBox{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;margin-top:10px}.chartCanvas{width:100%;height:260px;border:1px solid var(--line);border-radius:8px;background:#fff}.photoGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}.photoBox{border:1px solid var(--line);border-radius:10px;padding:10px;background:#f8f8fa}.photoBox img{width:100%;max-height:360px;object-fit:contain;border-radius:8px;background:#fff;border:1px solid var(--line)}.photoControls{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}@media print{body{background:white}main{max-width:none;margin:0;padding:0}section{box-shadow:none;break-inside:avoid}button,.btnrow,#toast{display:none}header,th{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header>
+<h1>Jeff's Fitness + Nutrition Tracker V8</h1>
+<p>Daily weight/waist • Bowflex progression • Cardio • Meals • PRs • Required fields • Volume tracking • Signal bar • Visual dashboard • Smart recommendations • Scorecards • Progress reports</p>
+</header>
+<main>
+
+<section class="requiredBox" id="dailyProcessInstructions">
+<h2>Daily Use Instructions - Don’t Miss These Steps <span class="reqTag">START HERE</span></h2>
+<div class="note">
+Use this checklist every time you log a day. The tracker works best when you follow the same order each time.
+</div>
+
+<h3>1. Start a New Day</h3>
+<div class="grid">
+ <div class="card"><b>Set the Entry Date</b><br>Confirm the Date field is the day you are logging. Most of the entry is for that day.</div>
+ <div class="card"><b>Select Day Type</b><br>Choose Lift Day, Cardio Only, or Rest / Light Movement.</div>
+ <div class="card"><b>Enter Daily Basics</b><br>Weight and waist = this morning. Energy/joint pain = how you feel today. Sleep hours and In Bed by 11 = last night.</div>
+</div>
+
+<h3>2. Log the Workout / Cardio</h3>
+<div class="grid">
+ <div class="card"><b>For Lift Days</b><br>Select the rods used for each exercise, then enter reps for each set. The UP?, Volume, and Status fields update automatically.</div>
+ <div class="card"><b>For Cardio</b><br>Mark Bike Completed for today, then enter minutes, level/resistance, and RPM if available.</div>
+ <div class="card"><b>Add Notes</b><br>Use notes for soreness, missed meals, bad sleep, strong lifts, weak lifts, or anything that explains the day.</div>
+</div>
+
+<h3>3. Complete Meals + Daily Checks</h3>
+<div class="grid">
+ <div class="card"><b>Meals</b><br>Check each meal completed today. This feeds the daily score and progress reports.</div>
+ <div class="card"><b>Targets</b><br>Check Protein, Water, Light Movement, and Avoided Junk/Fast Food for today when completed.</div>
+ <div class="card"><b>Before Saving</b><br>Click Check Missing Fields if you want the tracker to confirm the core required fields are complete.</div>
+</div>
+
+<h3>4. Save, Refresh, and Review</h3>
+<div class="grid">
+ <div class="card"><b>Save Entry</b><br>Click Save Entry after the day/workout is complete. This stores the entry and updates the dashboard, scorecards, charts, PRs, and progress tracking.</div>
+ <div class="card"><b>Refresh Dashboard</b><br>Use Refresh Dashboard if anything looks stale after saving or if you return to the file later.</div>
+ <div class="card"><b>Next Workout</b><br>Click Generate Next Workout Plan after entries are saved to get recommended rod setup and progression guidance.</div>
+</div>
+
+<h3>5. Weekly Review Process</h3>
+<div class="grid">
+ <div class="card"><b>Week Ending</b><br>The tool auto-selects the current Sunday and reviews the Monday-Sunday week. Change it only when reviewing an older week.</div>
+ <div class="card"><b>Auto Calculate Week</b><br>Click Auto Calculate Week near the end of Sunday or after the week is complete. It fills in averages, workouts, cardio, meals, protein, water, sleep, and weekly score.</div>
+ <div class="card"><b>Save Weekly Review</b><br>After Auto Calculate Week, add Best Win and Adjustments for Next Week, then click Save Weekly Review.</div>
+</div>
+
+<h3>6. Starting the Next Day</h3>
+<div class="grid">
+ <div class="card"><b>Clear Form</b><br>After saving, click Clear Form before starting a new day so old reps, checks, and notes don’t carry forward.</div>
+ <div class="card"><b>Enter the New Date</b><br>Set the new entry date, then repeat the same top-to-bottom process.</div>
+ <div class="card"><b>Do Not Delete Entries</b><br>Only use Delete All Entries if you intentionally want to wipe the full history.</div>
+</div>
+</section>
+
+
+
+<section class="requiredBox">
+<h2>Today's Entry - Start Here <span class="reqTag">DAILY UPDATE</span></h2>
+<div class="note">
+Fill this section from top to bottom. This is the only section you need while logging your day/workout. The dashboard, scorecards, and reports below update after you save.
+</div>
+
+<h3>Daily Basics</h3>
+<div class="note"><b>Timeframe reminder:</b> Weight and waist are for this morning. Sleep Hours and In Bed by 11 are from last night. Workout, cardio, meals, protein, water, steps, and notes are for the entry date.</div>
+<div class="grid">
+<label>Date <span class="reqTag">Required</span><input type="date" id="date"></label>
+<label>Day Type <span class="reqTag">Required</span>
+<select id="dayType">
+<option>Lift Day</option>
+<option>Rest / Light Movement</option>
+<option>Cardio Only</option>
+</select>
+</label>
+<label>Body Weight <span class="reqTag">Daily</span><input type="number" id="weight" step="0.1" placeholder="lbs"></label>
+<label>Waist Size <span class="reqTag">Daily</span><input type="number" id="waist" step="0.1" placeholder="inches"></label>
+<label>Energy 1-10 <input type="number" id="energy" min="1" max="10"></label>
+<label>Joint Pain 1-10 <input type="number" id="joint" min="1" max="10"></label>
+<label>Sleep Hours (Last Night) <input type="number" id="sleepHours" step="0.25" placeholder="hours from last night"></label>
+<label>In Bed by 11? (Last Night) <span class="reqTag">Score</span>
+<select id="bed">
+<option>No</option>
+<option>Yes</option>
+</select>
+</label>
+</div>
+
+<h3>Workout</h3>
+<table id="exerciseTable">
+<thead><tr><th>Exercise</th><th>Rods</th><th>Set 1</th><th>Set 2</th><th>Set 3</th><th>Set 4</th><th>UP?</th><th>Volume</th><th>Status / Notes</th></tr></thead>
+<tbody>
+<tr><td>Chest Press</td><td>
+
+<div class="presetLabel">Individual rods</div>
+<div class="rodGroup"><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="5" data-label="5" onchange="manualRodChanged(this)"> 5</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="10" data-label="10A" onchange="manualRodChanged(this)"> 10A</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="10" data-label="10B" onchange="manualRodChanged(this)"> 10B</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="30" data-label="30" onchange="manualRodChanged(this)"> 30</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="50" data-label="50" onchange="manualRodChanged(this)"> 50</label></div>
+<div class="rodTotal">Total: <span>0</span></div>
+</td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><input type="checkbox" class="upCheck"></td><td><div class="volumeBox">0</div><div class="volumeTrend">—</div></td><td><div class="status">—</div><input class="noteInput" placeholder="notes"></td></tr>
+<tr><td>Seated Rows</td><td>
+
+<div class="presetLabel">Individual rods</div>
+<div class="rodGroup"><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="5" data-label="5" onchange="manualRodChanged(this)"> 5</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="10" data-label="10A" onchange="manualRodChanged(this)"> 10A</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="10" data-label="10B" onchange="manualRodChanged(this)"> 10B</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="30" data-label="30" onchange="manualRodChanged(this)"> 30</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="50" data-label="50" onchange="manualRodChanged(this)"> 50</label></div>
+<div class="rodTotal">Total: <span>0</span></div>
+</td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><input type="checkbox" class="upCheck"></td><td><div class="volumeBox">0</div><div class="volumeTrend">—</div></td><td><div class="status">—</div><input class="noteInput" placeholder="notes"></td></tr>
+<tr><td>Shrugs</td><td>
+
+<div class="presetLabel">Individual rods</div>
+<div class="rodGroup"><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="5" data-label="5" onchange="manualRodChanged(this)"> 5</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="10" data-label="10A" onchange="manualRodChanged(this)"> 10A</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="10" data-label="10B" onchange="manualRodChanged(this)"> 10B</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="30" data-label="30" onchange="manualRodChanged(this)"> 30</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="50" data-label="50" onchange="manualRodChanged(this)"> 50</label></div>
+<div class="rodTotal">Total: <span>0</span></div>
+</td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td>—</td><td><input type="checkbox" class="upCheck"></td><td><div class="volumeBox">0</div><div class="volumeTrend">—</div></td><td><div class="status">—</div><input class="noteInput" placeholder="notes"></td></tr>
+<tr><td>Bicep Curls</td><td>
+
+<div class="presetLabel">Individual rods</div>
+<div class="rodGroup"><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="5" data-label="5" onchange="manualRodChanged(this)"> 5</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="10" data-label="10A" onchange="manualRodChanged(this)"> 10A</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="10" data-label="10B" onchange="manualRodChanged(this)"> 10B</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="30" data-label="30" onchange="manualRodChanged(this)"> 30</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="50" data-label="50" onchange="manualRodChanged(this)"> 50</label></div>
+<div class="rodTotal">Total: <span>0</span></div>
+</td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td>—</td><td><input type="checkbox" class="upCheck"></td><td><div class="volumeBox">0</div><div class="volumeTrend">—</div></td><td><div class="status">—</div><input class="noteInput" placeholder="notes"></td></tr>
+<tr><td>Overhead Triceps</td><td>
+
+<div class="presetLabel">Individual rods</div>
+<div class="rodGroup"><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="5" data-label="5" onchange="manualRodChanged(this)"> 5</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="10" data-label="10A" onchange="manualRodChanged(this)"> 10A</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="10" data-label="10B" onchange="manualRodChanged(this)"> 10B</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="30" data-label="30" onchange="manualRodChanged(this)"> 30</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="50" data-label="50" onchange="manualRodChanged(this)"> 50</label></div>
+<div class="rodTotal">Total: <span>0</span></div>
+</td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td>—</td><td><input type="checkbox" class="upCheck"></td><td><div class="volumeBox">0</div><div class="volumeTrend">—</div></td><td><div class="status">—</div><input class="noteInput" placeholder="notes"></td></tr>
+<tr><td>Leg Extensions</td><td>
+
+<div class="presetLabel">Individual rods</div>
+<div class="rodGroup"><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="5" data-label="5" onchange="manualRodChanged(this)"> 5</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="10" data-label="10A" onchange="manualRodChanged(this)"> 10A</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="10" data-label="10B" onchange="manualRodChanged(this)"> 10B</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="30" data-label="30" onchange="manualRodChanged(this)"> 30</label><label class="rodTile"><input type="checkbox" class="rodCheck" data-value="50" data-label="50" onchange="manualRodChanged(this)"> 50</label></div>
+<div class="rodTotal">Total: <span>0</span></div>
+</td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></td><td>—</td><td><input type="checkbox" class="upCheck"></td><td><div class="volumeBox">0</div><div class="volumeTrend">—</div></td><td><div class="status">—</div><input class="noteInput" placeholder="notes"></td></tr>
+<tr><td>Vacuum Plank</td><td>Bodyweight</td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="20">20 sec</option><option value="30">30 sec</option><option value="40">40 sec</option><option value="50">50 sec</option><option value="60">60 sec</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="20">20 sec</option><option value="30">30 sec</option><option value="40">40 sec</option><option value="50">50 sec</option><option value="60">60 sec</option></select></td><td><select class="repSelect" onchange="updateExerciseStatus(this)"><option value=""></option><option value="20">20 sec</option><option value="30">30 sec</option><option value="40">40 sec</option><option value="50">50 sec</option><option value="60">60 sec</option></select></td><td>—</td><td><input type="checkbox" class="upCheck"></td><td><div class="volumeBox">0</div><div class="volumeTrend">—</div></td><td><div class="status">—</div><input class="noteInput" placeholder="notes"></td></tr>
+</tbody>
+</table>
+<p class="small"><b>Auto logic:</b> all working sets at 12+ = Increase Next Time. Any working set below 8 = Too Heavy / Adjust. Otherwise = On Target. Plank uses time instead of reps.</p>
+
+<h3>Cardio</h3>
+<div class="grid">
+<label>Bike Completed? <select id="bikeDone"><option>No</option><option>Yes</option></select></label>
+<label>Minutes <input type="number" id="bikeMinutes"></label>
+<label>Level / Resistance <input id="bikeLevel" placeholder="ex: 5-8"></label>
+<label>Avg RPM <input type="number" id="bikeRpm"></label>
+</div>
+
+<h3>Meals + Daily Checks</h3>
+<div class="grid checklist">
+<div class="card">
+<b>Meals</b>
+<label><input type="checkbox" id="meal1"> Breakfast + TRT</label>
+<label><input type="checkbox" id="meal2"> Meal 2 protein</label>
+<label><input type="checkbox" id="meal3"> Lunch</label>
+<label><input type="checkbox" id="meal4"> Pre-workout meal</label>
+<label><input type="checkbox" id="meal5"> Dinner / post-workout</label>
+<label><input type="checkbox" id="snack"> Optional night protein</label>
+</div>
+<div class="card">
+<b>Targets</b>
+<label><input type="checkbox" id="protein"> Protein goal hit</label>
+<label><input type="checkbox" id="water"> Water goal hit</label>
+<label><input type="checkbox" id="steps"> Light movement / walk</label>
+<label><input type="checkbox" id="noJunk"> Avoided junk/fast food</label>
+</div>
+<div class="card">
+<b>Daily Notes</b>
+<textarea id="notes" placeholder="Today notes: soreness, strength, appetite, mood, missed meal, bad sleep impact, etc."></textarea>
+</div>
+</div>
+
+<div class="btnrow">
+<button onclick="saveEntry()">Save Entry</button>
+<button class="secondary" onclick="validateRequired()">Check Missing Fields</button>
+<button class="secondary" onclick="window.print()">Print</button>
+<button class="warning" onclick="clearForm()">Clear Form</button>
+</div>
+</section>
+
+<section>
+<h2>Dashboard</h2>
+<div class="grid">
+ <div class="card"><div class="small">Total Saved Entries</div><div class="metric" id="dashEntries">0</div></div>
+ <div class="card"><div class="small">Latest Weight</div><div class="metric" id="dashWeight">—</div></div>
+ <div class="card"><div class="small">Latest Waist</div><div class="metric" id="dashWaist">—</div></div>
+ <div class="card"><div class="small">Latest Bike Minutes</div><div class="metric" id="dashBike">—</div></div>
+ <div class="card"><div class="small">Best Chest Press</div><div class="metric" id="dashChest">—</div></div>
+ <div class="card"><div class="small">Best Seated Row</div><div class="metric" id="dashRow">—</div></div>
+</div>
+<p class="small">Best lift is based on highest entered resistance text/number that can be compared. Use consistent entries like “90” or “50+30+10”.</p>
+</section>
+
+
+
+<section>
+<h2>Visual Dashboard</h2>
+<div class="note">
+Charts update from your saved entries. Use the dropdown to switch the strength chart by exercise.
+</div>
+
+<div class="grid">
+ <div class="chartBox">
+  <h3>Weight Trend</h3>
+  <canvas id="weightChart" class="chartCanvas"></canvas>
+ </div>
+ <div class="chartBox">
+  <h3>Waist Trend</h3>
+  <canvas id="waistChart" class="chartCanvas"></canvas>
+ </div>
+</div>
+
+<div class="chartBox">
+ <h3>Strength Trend</h3>
+ <label>Select Exercise
+  <select id="strengthExercise" onchange="renderAllCharts()">
+   <option>Chest Press</option>
+   <option>Seated Rows</option>
+   <option>Shrugs</option>
+   <option>Bicep Curls</option>
+   <option>Overhead Triceps</option>
+   <option>Leg Extensions</option>
+   <option>Vacuum Plank</option>
+  </select>
+ </label>
+ <canvas id="strengthChart" class="chartCanvas"></canvas>
+</div>
+
+
+<div class="chartBox">
+ <h3>Volume Trend</h3>
+ <label>Select Exercise
+  <select id="volumeExercise" onchange="renderAllCharts()">
+   <option>Chest Press</option>
+   <option>Seated Rows</option>
+   <option>Shrugs</option>
+   <option>Bicep Curls</option>
+   <option>Overhead Triceps</option>
+   <option>Leg Extensions</option>
+   <option>Vacuum Plank</option>
+  </select>
+ </label>
+ <canvas id="volumeChart" class="chartCanvas"></canvas>
+</div>
+
+<div class="chartBox">
+ <h3>Score Trend</h3>
+ <canvas id="scoreChart" class="chartCanvas"></canvas>
+</div>
+
+<div class="btnrow">
+<button onclick="renderAllCharts()">Refresh Charts</button>
+</div>
+</section>
+
+<section>
+<h2>Photo Comparison</h2>
+<div class="note">
+Store a first-day picture and a most-recent picture for side-by-side comparison. Photos are saved only in this browser/device.
+</div>
+
+<div class="photoGrid">
+ <div class="photoBox">
+  <h3>First Day Picture</h3>
+  <img id="firstPhotoPreview" alt="First day photo preview">
+  <input type="file" accept="image/*" id="firstPhotoInput" onchange="savePhoto(&#39;firstPhotoInput&#39;,&#39;firstPhoto&#39;)">
+  <div class="photoControls">
+   <button class="warning" onclick="deletePhoto(&#39;firstPhoto&#39;)">Delete First Photo</button>
+  </div>
+ </div>
+ <div class="photoBox">
+  <h3>Most Recent Picture</h3>
+  <img id="recentPhotoPreview" alt="Recent photo preview">
+  <input type="file" accept="image/*" id="recentPhotoInput" onchange="savePhoto(&#39;recentPhotoInput&#39;,&#39;recentPhoto&#39;)">
+  <div class="photoControls">
+   <button class="warning" onclick="deletePhoto(&#39;recentPhoto&#39;)">Delete Recent Photo</button>
+  </div>
+ </div>
+</div>
+</section>
+
+<section>
+<h2>Progress Since First Entry</h2>
+<div class="grid">
+ <div class="card good"><div class="small">Weight Change</div><div class="metric" id="progWeight">—</div><div class="small" id="progWeightSub"></div></div>
+ <div class="card good"><div class="small">Waist Change</div><div class="metric" id="progWaist">—</div><div class="small" id="progWaistSub"></div></div>
+ <div class="card"><div class="small">Workout Entries</div><div class="metric" id="progWorkoutCount">0</div></div>
+ <div class="card"><div class="small">Total Bike Minutes</div><div class="metric" id="progBikeTotal">0</div></div>
+ <div class="card"><div class="small">UP / Progression Marks</div><div class="metric" id="progUpMarks">0</div></div>
+ <div class="card"><div class="small">Average Meals Completed</div><div class="metric" id="progMeals">—</div></div>
+</div>
+
+<h3>Consistency Scorecard</h3>
+<div class="grid">
+ <div class="card"><b>Protein Goal</b><div class="progressWrap"><div class="progressBar" id="barProtein"></div></div><div class="small" id="txtProtein">—</div></div>
+ <div class="card"><b>Water Goal</b><div class="progressWrap"><div class="progressBar" id="barWater"></div></div><div class="small" id="txtWater">—</div></div>
+ <div class="card"><b>In Bed by 11 (Last Night)</b><div class="progressWrap"><div class="progressBar" id="barSleep"></div></div><div class="small" id="txtSleep">—</div></div>
+ <div class="card"><b>Cardio Completion</b><div class="progressWrap"><div class="progressBar" id="barCardio"></div></div><div class="small" id="txtCardio">—</div></div>
+</div>
+<p class="small">This section automatically updates every time you save an entry.</p>
+</section>
+
+
+<section>
+<h2>Scorecards</h2>
+<div class="note">
+<b>Scoring logic:</b> This is an accountability score, not a medical/fitness diagnosis. It rewards the behaviors that drive results: workout/cardio, meals, protein, water, sleep, and progress tracking.
+</div>
+
+<div class="grid">
+ <div class="card">
+  <div class="small">Current Entry Score</div>
+  <div class="metric" id="scoreEntry">—</div>
+  <div class="progressWrap"><div class="progressBar" id="barScoreEntry"></div></div>
+  <div class="small" id="scoreEntryText">Save an entry to calculate.</div>
+ </div>
+
+ <div class="card">
+  <div class="small">This Week Score</div>
+  <div class="metric" id="scoreWeek">—</div>
+  <div class="progressWrap"><div class="progressBar" id="barScoreWeek"></div></div>
+  <div class="small" id="scoreWeekText">Based on entries this calendar week.</div>
+ </div>
+
+ <div class="card">
+  <div class="small">This Month Score</div>
+  <div class="metric" id="scoreMonth">—</div>
+  <div class="progressWrap"><div class="progressBar" id="barScoreMonth"></div></div>
+  <div class="small" id="scoreMonthText">Based on entries this month.</div>
+ </div>
+
+ <div class="card">
+  <div class="small">Lifetime Score</div>
+  <div class="metric" id="scoreLife">—</div>
+  <div class="progressWrap"><div class="progressBar" id="barScoreLife"></div></div>
+  <div class="small" id="scoreLifeText">Based on all saved entries.</div>
+ </div>
+</div>
+
+<h3>Score Breakdown</h3>
+<table id="scoreBreakdown">
+<thead><tr><th>Period</th><th>Entries</th><th>Workout/Cardio</th><th>Meals</th><th>Protein</th><th>Water</th><th>Sleep</th><th>Tracking</th><th>Total</th></tr></thead>
+<tbody></tbody>
+</table>
+</section>
+
+
+<section>
+<h2>Overall Progress Report</h2>
+<div class="note">
+<b>How to use:</b> Click Generate Progress Report after saving entries. It reviews the current week and lifetime history, then gives wins, improvement areas, and suggested edits.
+</div>
+
+<div class="btnrow">
+<button onclick="generateProgressReport()">Generate Progress Report</button>
+</div>
+
+<h3>Current Week Report</h3>
+<textarea id="currentWeekReport" readonly="" style="min-height:180px;"></textarea>
+
+<h3>Lifetime Report</h3>
+<textarea id="lifetimeReport" readonly="" style="min-height:180px;"></textarea>
+</section>
+
+
+<section>
+<h2>Next Workout Recommendations</h2>
+<div class="note">
+<b>How it works:</b> This reviews your saved workout history by exercise and recommends the next rod setup using your actual rods: 5, 10A, 10B, 30, 50.
+</div>
+<div class="btnrow">
+<button onclick="generateNextWorkoutPlan()">Generate Next Workout Plan</button>
+</div>
+<table id="nextWorkoutTable">
+<thead>
+<tr><th>Exercise</th><th>Last Setup</th><th>Recent Performance</th><th>Volume</th><th>Recommendation</th><th>Suggested Rods</th></tr>
+</thead>
+<tbody></tbody>
+</table>
+</section>
+
+<section>
+<h2>Daily Time Plan</h2>
+<div class="grid">
+ <div class="card"><div class="time">7:30 AM</div><b>Wake + weigh/waist</b><br>Log weight and waist daily if you want. Same time/conditions is best.</div>
+ <div class="card"><div class="time">7:45–8:15 AM</div><b>Breakfast + TRT</b><br>Eggs or fat-containing meal. Follow prescription directions.</div>
+ <div class="card"><div class="time">10:30 AM</div><b>Meal 2</b><br>Greek yogurt or protein shake + berries.</div>
+ <div class="card"><div class="time">1:00 PM</div><b>Lunch</b><br>Protein + veggies + optional carb.</div>
+ <div class="card"><div class="time">4:30–5:15 PM</div><b>Pre-workout</b><br>Protein + fruit/carb. Keep it light.</div>
+ <div class="card"><div class="time">6:15–7:15 PM</div><b>Bowflex</b><br>Mon/Wed/Fri. Straight sets.</div>
+ <div class="card"><div class="time">7:15–7:40 PM</div><b>NordicTrack</b><br>15–25 min moderate pace.</div>
+ <div class="card"><div class="time">8:00–8:45 PM</div><b>Dinner / Post-workout</b><br>Protein + carb + veggies.</div>
+ <div class="card"><div class="time">10:15 PM</div><b>Optional protein</b><br>Cottage cheese or shake.</div>
+ <div class="card"><div class="time">11:00 PM</div><b>Bed</b><br>Sleep is part of the program.</div>
+</div>
+</section>
+
+<section>
+<h2>Weekly Review - Auto Calculate</h2>
+<div class="note"><b>How to use:</b> The Week Ending date auto-selects the current Sunday. Click Auto Calculate Week to review Monday-Sunday entries. You can still change the date to review an older week.</div>
+
+<div class="grid">
+<label>Week Ending <input type="date" id="weekEnding"></label>
+<label>Average Weight <input type="number" id="avgWeight" step="0.1" readonly=""></label>
+<label>Average Waist <input type="number" id="avgWaist" step="0.1" readonly=""></label>
+<label>Workouts Completed <input type="number" id="workoutsDone" readonly=""></label>
+<label>Cardio Sessions <input type="number" id="cardioDone" readonly=""></label>
+<label>Total Cardio Minutes <input type="number" id="weeklyCardioMinutes" readonly=""></label>
+<label>Average Meals / Day <input type="text" id="weeklyMealsAvg" readonly=""></label>
+<label>Protein Goal Days <input type="text" id="weeklyProteinDays" readonly=""></label>
+<label>Water Goal Days <input type="text" id="weeklyWaterDays" readonly=""></label>
+<label>In Bed by 11 Nights <input type="text" id="weeklySleepDays" readonly=""></label>
+<label>Average Score <input type="text" id="weeklyAvgScore" readonly=""></label>
+<label>Best Win This Week <input id="weeklyWin"></label>
+</div>
+
+<label>Auto Summary<textarea id="weeklyAutoSummary" readonly=""></textarea></label>
+<label>Adjustments for Next Week<textarea id="weeklyAdjust"></textarea></label>
+
+<div class="btnrow">
+<button onclick="autoCalculateWeekly()">Auto Calculate Week</button>
+<button onclick="saveWeekly()">Save Weekly Review</button>
+</div>
+</section>
+
+<section>
+<h2>Saved Entries</h2>
+<div class="btnrow">
+<button class="secondary" onclick="exportCSV()">Export CSV Backup</button>
+<button class="secondary" onclick="renderEntries()">Refresh Dashboard</button>
+<button class="warning" onclick="clearAllEntries()">Delete All Entries</button>
+</div>
+<table id="savedTable">
+<thead><tr><th>Date</th><th>Type</th><th>Weight</th><th>Waist</th><th>Bike</th><th>Meals</th><th>Protein</th><th>Water</th><th>Sleep</th><th>Notes</th></tr></thead>
+<tbody></tbody>
+</table>
+</section>
+
+<section>
+<h2>PR / Strength Tracker</h2>
+<table id="prTable"><thead><tr><th>Exercise</th><th>Best Resistance Entry</th><th>Date</th><th>Best Reps Total</th><th>Best Volume</th></tr></thead><tbody></tbody></table>
+</section>
+
+</main>
+<div id="toast"></div>
+
+<script>
+function toast(msg){const t=document.getElementById('toast');t.innerText=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2200)}
+function parseResistance(v){ if(!v) return 0; let s=String(v).replace(/\s/g,''); if(s.includes('(')) s=s.split('(')[0]; if(s.includes('+')) return s.split('+').reduce((a,b)=>a+(parseFloat(b)||0),0); return parseFloat(s)||0; }
+function getEntries(){return JSON.parse(localStorage.getItem("fitnessV2Entries")||"[]")}
+function setEntries(e){localStorage.setItem("fitnessV2Entries",JSON.stringify(e))}
+
+
+
+function wireTileControls(){}
+function getRowStatus(row){
+ const exercise = row.children[0].innerText;
+ const reps = [...row.querySelectorAll(".repSelect")].map(s=>parseFloat(s.value)).filter(v=>!isNaN(v));
+ if(!reps.length) return "—";
+ if(exercise === "Vacuum Plank"){
+   if(reps.every(v=>v>=40)) return "Increase Hold";
+   if(reps.some(v=>v<20)) return "Build Time";
+   return "On Target";
+ }
+ const up = reps.length >= 3 && reps.every(v=>v>=12);
+ const heavy = reps.some(v=>v<8);
+ if(up) return "Increase Next Time";
+ if(heavy) return "Too Heavy / Adjust";
+ return "On Target";
+}
+
+function selectedRodValues(row){
+ return [...row.querySelectorAll(".rodCheck:checked")].map(b=>parseFloat(b.dataset.value)||0);
+}
+function selectedRodLabels(row){
+ return [...row.querySelectorAll(".rodCheck:checked")].map(b=>b.dataset.label || "");
+}
+function rodTotal(row){
+ return selectedRodValues(row).reduce((a,v)=>a+v,0);
+}
+function updateTileVisuals(row){
+ row.querySelectorAll(".rodTile").forEach(lbl=>{
+   const chk = lbl.querySelector("input");
+   if(chk && chk.checked) lbl.classList.add("selected"); else lbl.classList.remove("selected");
+ });
+ row.querySelectorAll(".presetTile").forEach(lbl=>{
+   const chk = lbl.querySelector("input");
+   if(chk && chk.checked) lbl.classList.add("selected"); else lbl.classList.remove("selected");
+ });
+}
+function manualRodChanged(chk){
+ const row = chk.closest("tr");
+ row.querySelectorAll(".presetCheck").forEach(p=>p.checked=false);
+ updateExerciseStatus(chk);
+}
+function applyPresetCheck(chk){
+ const row = chk.closest("tr");
+ const rods = (chk.dataset.rods || "").split(",");
+ row.querySelectorAll(".rodCheck").forEach(r=>{
+   r.checked = rods.includes(r.dataset.label);
+ });
+ updateExerciseStatus(chk);
+}
+
+
+
+function rowRepTotal(row){
+ return [...row.querySelectorAll(".repSelect")].map(s=>parseFloat(s.value)).filter(v=>!isNaN(v)).reduce((a,b)=>a+b,0);
+}
+function rowVolume(row){
+ const exercise = row.children[0].innerText;
+ const reps = rowRepTotal(row);
+ if(exercise === "Vacuum Plank") return reps; // seconds total instead of lbs moved
+ return rodTotal(row) * reps;
+}
+function updateRowVolume(row){
+ const exercise = row.children[0].innerText;
+ const vol = rowVolume(row);
+ const box = row.querySelector(".volumeBox");
+ const trend = row.querySelector(".volumeTrend");
+ if(box){
+   box.innerText = exercise === "Vacuum Plank" ? (vol ? vol + " sec" : "0") : (vol ? vol.toLocaleString() + " lbs" : "0 lbs");
+ }
+ if(trend){
+   trend.innerText = "Auto";
+ }
+}
+
+function updateExerciseStatus(el){
+ const row = el.closest("tr");
+ if(!row) return;
+ updateTileVisuals(row);
+ const total = rodTotal(row);
+ const totalSpan = row.querySelector(".rodTotal span");
+ if(totalSpan) totalSpan.innerText = total;
+ const statusText = getRowStatus(row);
+ const status = row.querySelector(".status");
+ const up = row.querySelector(".upCheck");
+ if(status){
+   status.className = "status";
+   status.innerText = statusText;
+   if(statusText.includes("Increase")) status.classList.add("up");
+   else if(statusText.includes("Target")) status.classList.add("target");
+   else if(statusText.includes("Heavy") || statusText.includes("Build")) status.classList.add("heavy");
+ }
+ if(up) up.checked = statusText.includes("Increase");
+ updateRowVolume(row);
+}
+
+function getExerciseRows(){
+ return [...document.querySelectorAll("#exerciseTable tbody tr")].map(r=>{
+  const exercise = r.children[0].innerText;
+  const total = rodTotal(r);
+  const rods = selectedRodLabels(r);
+  const resistance = exercise === "Vacuum Plank" ? "Bodyweight" : (total ? total + " (" + rods.join("+") + ")" : "");
+  const reps = [...r.querySelectorAll(".repSelect")].map(s=>s.value);
+  const status = getRowStatus(r);
+  const note = r.querySelector(".noteInput")?.value || "";
+  const up = r.querySelector(".upCheck")?.checked || status.includes("Increase");
+  return {
+    exercise,
+    resistance,
+    set1: reps[0] || "",
+    set2: reps[1] || "",
+    set3: reps[2] || "",
+    set4: reps[3] || "",
+    volume: rowVolume(r),
+    up,
+    notes: status + (note ? " - " + note : "")
+  };
+ });
+}
+
+function mealCount(){return ["meal1","meal2","meal3","meal4","meal5","snack"].filter(id=>document.getElementById(id).checked).length}
+function saveEntry(){
+ const date=document.getElementById("date").value; if(!date){alert("Enter a date first.");return}
+ const entry={id:Date.now(),date,dayType:document.getElementById("dayType").value,weight:document.getElementById("weight").value,waist:document.getElementById("waist").value,energy:document.getElementById("energy").value,joint:document.getElementById("joint").value,sleepHours:document.getElementById("sleepHours").value,bed:document.getElementById("bed").value,exercises:getExerciseRows(),bikeDone:document.getElementById("bikeDone").value,bikeMinutes:document.getElementById("bikeMinutes").value,bikeLevel:document.getElementById("bikeLevel").value,bikeRpm:document.getElementById("bikeRpm").value,mealsCompleted:mealCount(),protein:document.getElementById("protein").checked,water:document.getElementById("water").checked,steps:document.getElementById("steps").checked,noJunk:document.getElementById("noJunk").checked,notes:document.getElementById("notes").value};
+ const entries=getEntries(); entries.push(entry); setEntries(entries); 
+function pct(n,d){return d?Math.round((n/d)*100):0}
+function setBar(idTxt,idBar,n,d){
+ const p=pct(n,d);
+ document.getElementById(idTxt).innerText=d?`${p}% (${n}/${d})`:"—";
+ document.getElementById(idBar).style.width=p+"%";
+}
+function updateProgress(entries){
+ const validWeight=entries.filter(e=>e.weight);
+ const validWaist=entries.filter(e=>e.waist);
+ const firstW=validWeight[0], lastW=validWeight[validWeight.length-1];
+ const firstWa=validWaist[0], lastWa=validWaist[validWaist.length-1];
+
+ if(firstW&&lastW){
+  const diff=(parseFloat(lastW.weight)-parseFloat(firstW.weight));
+  document.getElementById("progWeight").innerText=(diff>0?"+":"")+diff.toFixed(1)+" lb";
+  document.getElementById("progWeightSub").innerText=`${firstW.weight} → ${lastW.weight}`;
+ } else {
+  document.getElementById("progWeight").innerText="—";
+  document.getElementById("progWeightSub").innerText="";
+ }
+
+ if(firstWa&&lastWa){
+  const diff=(parseFloat(lastWa.waist)-parseFloat(firstWa.waist));
+  document.getElementById("progWaist").innerText=(diff>0?"+":"")+diff.toFixed(1)+" in";
+  document.getElementById("progWaistSub").innerText=`${firstWa.waist} → ${lastWa.waist}`;
+ } else {
+  document.getElementById("progWaist").innerText="—";
+  document.getElementById("progWaistSub").innerText="";
+ }
+
+ document.getElementById("progWorkoutCount").innerText=entries.filter(e=>e.dayType==="Lift Day").length;
+ document.getElementById("progBikeTotal").innerText=entries.reduce((a,e)=>a+(parseFloat(e.bikeMinutes)||0),0);
+ document.getElementById("progUpMarks").innerText=entries.reduce((a,e)=>a+(e.exercises||[]).filter(x=>x.up).length,0);
+ document.getElementById("progMeals").innerText=entries.length?(entries.reduce((a,e)=>a+(parseFloat(e.mealsCompleted)||0),0)/entries.length).toFixed(1)+"/6":"—";
+
+ setBar("txtProtein","barProtein",entries.filter(e=>e.protein).length,entries.length);
+ setBar("txtWater","barWater",entries.filter(e=>e.water).length,entries.length);
+ setBar("txtSleep","barSleep",entries.filter(e=>e.bed==="Yes").length,entries.length);
+ setBar("txtCardio","barCardio",entries.filter(e=>e.bikeDone==="Yes").length,entries.length);
+}
+
+wireTileControls();
+renderEntries();
+renderAllCharts();
+loadPhotos();
+updatePerformanceSignal(); generatePerformancePlan(); toast("Entry saved");
+}
+function saveWeekly(){
+ const reviews=JSON.parse(localStorage.getItem("fitnessV2Weekly")||"[]");
+ reviews.push({
+   id:Date.now(),
+   weekEnding:document.getElementById("weekEnding").value,
+   avgWeight:document.getElementById("avgWeight").value,
+   avgWaist:document.getElementById("avgWaist").value,
+   workoutsDone:document.getElementById("workoutsDone").value,
+   cardioDone:document.getElementById("cardioDone").value,
+   weeklyCardioMinutes:document.getElementById("weeklyCardioMinutes").value,
+   weeklyMealsAvg:document.getElementById("weeklyMealsAvg").value,
+   weeklyProteinDays:document.getElementById("weeklyProteinDays").value,
+   weeklyWaterDays:document.getElementById("weeklyWaterDays").value,
+   weeklySleepDays:document.getElementById("weeklySleepDays").value,
+   weeklyAvgScore:document.getElementById("weeklyAvgScore").value,
+   weeklyWin:document.getElementById("weeklyWin").value,
+   weeklyAutoSummary:document.getElementById("weeklyAutoSummary").value,
+   weeklyAdjust:document.getElementById("weeklyAdjust").value
+ });
+ localStorage.setItem("fitnessV2Weekly",JSON.stringify(reviews)); toast("Weekly review saved");
+}
+function renderEntries(){
+ const entries=getEntries().sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+ const tb=document.querySelector("#savedTable tbody"); tb.innerHTML="";
+ entries.forEach(e=>{const tr=document.createElement("tr");tr.innerHTML=`<td>${e.date||""}</td><td>${e.dayType||""}</td><td>${e.weight||""}</td><td>${e.waist||""}</td><td>${e.bikeDone||""} ${e.bikeMinutes?`(${e.bikeMinutes})`:""}</td><td>${e.mealsCompleted||0}/6</td><td>${e.protein?"Yes":"No"}</td><td>${e.water?"Yes":"No"}</td><td>${e.bed||""}</td><td>${(e.notes||"").replace(/</g,"&lt;").slice(0,90)}</td>`;tb.appendChild(tr)});
+ updateDashboard(entries); updatePR(entries); updateProgress(entries); updateScorecards(entries);
+}
+function updateDashboard(entries){
+ document.getElementById("dashEntries").innerText=entries.length;
+ const latest=[...entries].reverse().find(e=>e.weight||e.waist)||{};
+ document.getElementById("dashWeight").innerText=latest.weight?latest.weight+" lb":"—";
+ document.getElementById("dashWaist").innerText=latest.waist?latest.waist+" in":"—";
+ const latestBike=[...entries].reverse().find(e=>e.bikeMinutes)||{};
+ document.getElementById("dashBike").innerText=latestBike.bikeMinutes?latestBike.bikeMinutes+" min":"—";
+ const prs=calcPR(entries);
+ document.getElementById("dashChest").innerText=prs["Chest Press"]?prs["Chest Press"].resistance:"—";
+ document.getElementById("dashRow").innerText=prs["Seated Rows"]?prs["Seated Rows"].resistance:"—";
+}
+function repsTotal(x){return ["set1","set2","set3","set4"].reduce((a,k)=>a+(parseFloat(x[k])||0),0)}
+function calcPR(entries){
+ const prs={};
+ entries.forEach(e=>(e.exercises||[]).forEach(x=>{
+  const val=parseResistance(x.resistance), total=repsTotal(x), volume=parseFloat(x.volume)||0;
+  if(!prs[x.exercise] || volume>prs[x.exercise].volume || (volume===prs[x.exercise].volume && val>prs[x.exercise].val)){
+    prs[x.exercise]={date:e.date,resistance:x.resistance,val,total,volume};
+  }
+ }));
+ return prs;
+}
+function updatePR(entries){
+ const prs=calcPR(entries), tb=document.querySelector("#prTable tbody"); tb.innerHTML="";
+ Object.keys(prs).forEach(k=>{const p=prs[k];const tr=document.createElement("tr");tr.innerHTML=`<td>${k}</td><td>${p.resistance}</td><td>${p.date}</td><td>${p.total}</td><td>${p.volume ? p.volume.toLocaleString() : ""}</td>`;tb.appendChild(tr)});
+}
+
+
+
+
+
+function markMissing(id, missing){
+ const el=document.getElementById(id);
+ if(!el) return;
+ if(missing) el.classList.add("missing"); else el.classList.remove("missing");
+}
+function validateRequired(){
+ const required = ["date","weight","waist"];
+ let missing = [];
+ required.forEach(id=>{
+   const el=document.getElementById(id);
+   const isMissing = !el || !el.value;
+   markMissing(id,isMissing);
+   if(isMissing) missing.push(id);
+ });
+ const dayType = document.getElementById("dayType").value;
+ if(dayType==="Lift Day"){
+   const hasWorkout = [...document.querySelectorAll("#exerciseTable .rodCheck:checked")].length>0 || [...document.querySelectorAll("#exerciseTable .repSelect")].some(s=>s.value);
+   if(!hasWorkout) missing.push("workout details");
+ }
+ if(missing.length){
+   alert("Missing: Date, Weight, Waist, and workout details if today is a Lift Day.");
+ } else {
+   alert("Core fields look complete.");
+ }
+}
+
+
+const rodCombos = [
+ {total:0, label:""},
+ {total:5, label:"5"},
+ {total:10, label:"10A"},
+ {total:15, label:"10A+5"},
+ {total:20, label:"10A+10B"},
+ {total:25, label:"10A+10B+5"},
+ {total:30, label:"30"},
+ {total:35, label:"30+5"},
+ {total:40, label:"30+10A"},
+ {total:45, label:"30+10A+5"},
+ {total:50, label:"50"},
+ {total:55, label:"50+5"},
+ {total:60, label:"50+10A"},
+ {total:65, label:"50+10A+5"},
+ {total:70, label:"50+10A+10B"},
+ {total:75, label:"50+10A+10B+5"},
+ {total:80, label:"50+30"},
+ {total:85, label:"50+30+5"},
+ {total:90, label:"50+30+10A"},
+ {total:95, label:"50+30+10A+5"},
+ {total:100, label:"50+30+10A+10B"},
+ {total:105, label:"50+30+10A+10B+5"}
+];
+function nearestCombo(total){
+ if(!total) return rodCombos[0];
+ let best = rodCombos[0];
+ rodCombos.forEach(c=>{
+   if(Math.abs(c.total-total) < Math.abs(best.total-total)) best = c;
+ });
+ return best;
+}
+function nextHigherCombo(total){
+ const sorted = rodCombos.filter(c=>c.total>0).sort((a,b)=>a.total-b.total);
+ return sorted.find(c=>c.total > total) || sorted[sorted.length-1];
+}
+function nextLowerCombo(total){
+ const sorted = rodCombos.filter(c=>c.total>0).sort((a,b)=>b.total-a.total);
+ return sorted.find(c=>c.total < total) || sorted[sorted.length-1];
+}
+function normalizeResistanceTotal(resistance){
+ return parseResistance(resistance);
+}
+function exerciseHistory(entries, exercise){
+ return entries
+   .filter(e => (e.exercises||[]).some(x => x.exercise === exercise && (normalizeResistanceTotal(x.resistance)>0 || repsTotal(x)>0)))
+   .map(e => {
+     const x = (e.exercises||[]).find(y => y.exercise === exercise);
+     return {
+       date:e.date,
+       total:normalizeResistanceTotal(x.resistance),
+       label:x.resistance,
+       reps:[x.set1,x.set2,x.set3,x.set4].map(v=>parseFloat(v)).filter(v=>!isNaN(v)),
+       repTotal:repsTotal(x),
+       volume:parseFloat(x.volume)||0,
+       status:x.notes || "",
+       up:x.up
+     };
+   })
+   .sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+}
+function avgReps(row){
+ if(!row || !row.reps.length) return 0;
+ return row.reps.reduce((a,b)=>a+b,0)/row.reps.length;
+}
+function recommendForExercise(entries, exercise){
+ const hist = exerciseHistory(entries, exercise);
+ if(!hist.length){
+   return {exercise,last:"—",perf:"No history yet",action:"Start with planned baseline",suggested:"Use your starting setup"};
+ }
+ const last = hist[hist.length-1];
+ const recent = hist.slice(-3);
+ const lastTwo = hist.slice(-2);
+ const lastTotal = last.total;
+ const lastCombo = nearestCombo(lastTotal);
+ const recentAvg = recent.reduce((a,r)=>a+avgReps(r),0)/recent.length;
+ const minRecent = Math.min(...recent.flatMap(r=>r.reps.length?r.reps:[99]));
+ const allRecentStrong = lastTwo.length>=2 && lastTwo.every(r=>r.reps.length>=3 && r.reps.every(v=>v>=10));
+ const allLastAtTop = last.reps.length>=3 && last.reps.every(v=>v>=12);
+ const anyTooHeavy = recent.some(r=>r.reps.some(v=>v<8));
+ const declined = recent.length>=2 && avgReps(recent[recent.length-1]) < avgReps(recent[0]) - 1.5;
+
+ let action = "Hold";
+ let suggested = lastCombo.label ? `${lastCombo.total} (${lastCombo.label})` : last.label;
+ const recentVolAvg = avg(recent.map(r=>r.volume||0));
+ let perf = `Recent avg: ${recentAvg.toFixed(1)} reps`;
+
+ if(exercise === "Vacuum Plank"){
+   const lastAvg = avgReps(last);
+   if(lastAvg >= 40) {
+     action = "Increase hold time";
+     suggested = "Add 5–10 seconds per set";
+   } else if(lastAvg < 20) {
+     action = "Build consistency";
+     suggested = "Stay at current hold time";
+   } else {
+     action = "Hold";
+     suggested = "Keep building to 40 seconds";
+   }
+   return {exercise,last:last.label || "Bodyweight",perf,action,suggested};
+ }
+
+ if(allLastAtTop || allRecentStrong || last.up){
+   const next = nextHigherCombo(lastTotal);
+   action = "Increase next workout";
+   suggested = `${next.total} (${next.label})`;
+ } else if(anyTooHeavy || declined){
+   const lower = nextLowerCombo(lastTotal);
+   action = "Reduce or hold for form";
+   suggested = anyTooHeavy ? `${lower.total} (${lower.label})` : `${lastCombo.total} (${lastCombo.label})`;
+ } else {
+   action = "Hold and build reps";
+   suggested = `${lastCombo.total} (${lastCombo.label})`;
+ }
+
+ perf += ` | Last: ${last.reps.join("/") || "no reps"}`;
+ return {exercise,last:last.label || `${lastTotal}`,perf,action,suggested};
+}
+function generateNextWorkoutPlan(){
+ const entries = getEntries().sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+ const startDate = entries[0]?.date;
+ const today = entries[entries.length-1]?.date;
+ let phaseMsg = "";
+ if(startDate && today){
+   const d1 = new Date(startDate);
+   const d2 = new Date(today);
+   const diffDays = Math.floor((d2 - d1)/(1000*60*60*24));
+   if(diffDays < 14){
+     phaseMsg = " | Phase: Weeks 1–2 (Baseline building)";
+   } else if(diffDays < 42){
+     phaseMsg = " | Phase: Weeks 3–6 (Strength response window)";
+   } else {
+     phaseMsg = " | Phase: Established progression";
+   }
+ }
+
+ const exercises = ["Chest Press","Seated Rows","Shrugs","Bicep Curls","Overhead Triceps","Leg Extensions","Vacuum Plank"];
+ const tb = document.querySelector("#nextWorkoutTable tbody");
+ if(!tb) return;
+ tb.innerHTML = "";
+ exercises.forEach(ex=>{
+   const r = recommendForExercise(entries, ex);
+   const tr = document.createElement("tr");
+   const hist = exerciseHistory(entries, ex);
+   const lastVol = hist.length ? hist[hist.length-1].volume : 0;
+   tr.innerHTML = `<td>${r.exercise}</td><td>${r.last}</td><td>${r.perf}</td><td>${lastVol ? lastVol.toLocaleString() : "—"}</td><td><b>${r.action}</b></td><td>${r.suggested}</td>`;
+   tb.appendChild(tr);
+ });
+ toast("Next workout recommendations generated");
+}
+
+function latestEntriesForCurrentWeek(entries){
+ const sorted = [...entries].sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+ const latest = sorted[sorted.length-1];
+ if(!latest) return [];
+ return sorted.filter(e=>sameWeek(e.date, latest.date));
+}
+function exerciseImprovementSuggestions(entries){
+ const suggestions = [];
+ const recent = [...entries].sort((a,b)=>String(a.date).localeCompare(String(b.date))).slice(-4);
+ const exerciseMap = {};
+ recent.forEach(e => (e.exercises||[]).forEach(x => {
+   if(!exerciseMap[x.exercise]) exerciseMap[x.exercise] = [];
+   exerciseMap[x.exercise].push({date:e.date, resistance:x.resistance, total:repsTotal(x), up:x.up});
+ }));
+ Object.keys(exerciseMap).forEach(ex => {
+   const rows = exerciseMap[ex].filter(r => parseResistance(r.resistance)>0 || r.total>0);
+   if(!rows.length) return;
+   const upCount = rows.filter(r=>r.up).length;
+   const last = rows[rows.length-1];
+   if(upCount >= 1){
+     suggestions.push(ex + ": marked UP recently — consider increasing resistance next time if form felt clean.");
+   } else if(last.total > 0 && ex !== "Vacuum Plank"){
+     suggestions.push(ex + ": keep same resistance until you hit the top rep range cleanly.");
+   }
+ });
+ return suggestions;
+}
+function buildPeriodReport(entries, label){
+ if(!entries.length) return label + " Report\\nNo entries available yet.";
+
+ const scoreObj = scorePeriod(entries);
+ const workouts = entries.filter(e=>e.dayType==="Lift Day").length;
+ const cardio = entries.filter(e=>e.bikeDone==="Yes").length;
+ const cardioMinutes = entries.reduce((a,e)=>a+(parseFloat(e.bikeMinutes)||0),0);
+ const proteinDays = entries.filter(e=>e.protein).length;
+ const waterDays = entries.filter(e=>e.water).length;
+ const sleepDays = entries.filter(e=>e.bed==="Yes").length;
+ const avgMeals = (entries.reduce((a,e)=>a+(parseFloat(e.mealsCompleted)||0),0)/entries.length).toFixed(1);
+ const upMarks = entries.reduce((a,e)=>a+(e.exercises||[]).filter(x=>x.up).length,0);
+ const avgWeight = avgNum(entries,"weight");
+ const avgWaist = avgNum(entries,"waist");
+ const prs = calcPR(entries);
+
+ let report = [];
+ report.push(label + " Report");
+ report.push("Score: " + (scoreObj ? scoreObj.total + "/100 (" + scoreLabel(scoreObj.total) + ")" : "No score"));
+ report.push("");
+ report.push("What went well / achievements:");
+ if(workouts >= 3 || (label==="Lifetime" && workouts > 0)) report.push("- Completed " + workouts + " lift workout" + (workouts===1?"":"s") + ".");
+ if(cardio > 0) report.push("- Completed " + cardio + " cardio session" + (cardio===1?"":"s") + " for " + cardioMinutes + " total minutes.");
+ if(upMarks > 0) report.push("- Logged " + upMarks + " UP/progression mark" + (upMarks===1?"":"s") + ".");
+ if(proteinDays/entries.length >= .8) report.push("- Protein consistency was strong (" + proteinDays + "/" + entries.length + " days).");
+ if(waterDays/entries.length >= .8) report.push("- Water consistency was strong (" + waterDays + "/" + entries.length + " days).");
+ if(sleepDays/entries.length >= .8) report.push("- Sleep timing was strong (" + sleepDays + "/" + entries.length + " days bed by 11).");
+ if(avgWeight) report.push("- Average weight logged: " + avgWeight + " lbs.");
+ if(avgWaist) report.push("- Average waist logged: " + avgWaist + " inches.");
+ if(Object.keys(prs).length) report.push("- Current best lifts and best volume are being tracked in the PR section.");
+
+ if(report[report.length-1] === "What went well / achievements:") report.push("- Entries are being logged, which is the foundation of the system.");
+
+ report.push("");
+ report.push("Improvements needed:");
+ if(label==="Current Week" && workouts < 3) report.push("- Aim for 3 lift workouts this week. Current: " + workouts + "/3.");
+ if(cardio < workouts) report.push("- Add bike cardio after more lift sessions. Current: " + cardio + " cardio sessions vs " + workouts + " lift workouts.");
+ if(parseFloat(avgMeals) < 5) report.push("- Meal consistency could improve. Average meals checked: " + avgMeals + "/6.");
+ if(proteinDays < entries.length) report.push("- Protein goal missed on " + (entries.length-proteinDays) + " day(s).");
+ if(waterDays < entries.length) report.push("- Water goal missed on " + (entries.length-waterDays) + " day(s).");
+ if(sleepDays < entries.length) report.push("- Bed-by-11 missed on " + (entries.length-sleepDays) + " day(s).");
+ if(!entries.some(e=>e.waist)) report.push("- Add waist entries so fat-loss progress is easier to see.");
+ if(!entries.some(e=>e.weight)) report.push("- Add daily weight entries so trend tracking works.");
+
+ report.push("");
+ report.push("Suggested edits / next actions:");
+ const exSuggestions = exerciseImprovementSuggestions(entries);
+ if(exSuggestions.length){
+   exSuggestions.slice(0,8).forEach(s=>report.push("- " + s));
+ } else {
+   report.push("- Keep the same resistance until you have enough entries to identify progression.");
+ }
+ if(scoreObj && scoreObj.total >= 85) report.push("- Overall plan is working well — do not overhaul it; focus on small weight increases and consistency.");
+ if(scoreObj && scoreObj.total < 70) report.push("- Do not add complexity yet. First tighten the basics: workouts, protein, water, and sleep.");
+ if(label==="Current Week" && workouts >= 3 && cardio >= 3) report.push("- You hit the core structure this week. Next focus should be clean progression on Chest Press and Rows.");
+
+ return report.join("\\n");
+}
+function generateProgressReport(){
+ const entries = getEntries().sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+ const startDate = entries[0]?.date;
+ const today = entries[entries.length-1]?.date;
+ let phaseMsg = "";
+ if(startDate && today){
+   const d1 = new Date(startDate);
+   const d2 = new Date(today);
+   const diffDays = Math.floor((d2 - d1)/(1000*60*60*24));
+   if(diffDays < 14){
+     phaseMsg = " | Phase: Weeks 1–2 (Baseline building)";
+   } else if(diffDays < 42){
+     phaseMsg = " | Phase: Weeks 3–6 (Strength response window)";
+   } else {
+     phaseMsg = " | Phase: Established progression";
+   }
+ }
+
+ const weekEntries = latestEntriesForCurrentWeek(entries);
+ document.getElementById("currentWeekReport").value = buildPeriodReport(weekEntries, "Current Week");
+ document.getElementById("lifetimeReport").value = buildPeriodReport(entries, "Lifetime");
+ toast("Progress report generated");
+}
+
+function avgNum(arr, key){
+ const vals = arr.map(e=>parseFloat(e[key])).filter(v=>!isNaN(v));
+ if(!vals.length) return "";
+ return (vals.reduce((a,b)=>a+b,0)/vals.length).toFixed(1);
+}
+function toLocalDate(dateStr){
+ if(dateStr instanceof Date){
+   const d = new Date(dateStr);
+   d.setHours(0,0,0,0);
+   return d;
+ }
+ const d = new Date(dateStr + "T00:00:00");
+ d.setHours(0,0,0,0);
+ return d;
+}
+function formatDateInput(d){
+ const y = d.getFullYear();
+ const m = String(d.getMonth()+1).padStart(2,"0");
+ const day = String(d.getDate()).padStart(2,"0");
+ return `${y}-${m}-${day}`;
+}
+function getSundayForDate(dateStr){
+ const d = dateStr ? toLocalDate(dateStr) : toLocalDate(new Date());
+ const daysUntilSunday = (7 - d.getDay()) % 7;
+ d.setDate(d.getDate() + daysUntilSunday);
+ return d;
+}
+function setDefaultWeekEndingSunday(){
+ const el = document.getElementById("weekEnding");
+ if(el && !el.value){
+   el.value = formatDateInput(getSundayForDate());
+ }
+}
+function weekRangeFromEnding(endStr){
+ if(!endStr) return null;
+ const end = getSundayForDate(endStr);
+ end.setHours(23,59,59,999);
+ const start = new Date(end);
+ start.setDate(end.getDate() - 6);
+ start.setHours(0,0,0,0);
+ return {start,end};
+}
+function entriesForWeekEnding(entries, endStr){
+ const range = weekRangeFromEnding(endStr);
+ if(!range) return [];
+ return entries.filter(e=>{
+   if(!e.date) return false;
+   const d = toLocalDate(e.date);
+   return d >= range.start && d <= range.end;
+ });
+}
+function autoCalculateWeekly(){
+ let endStr = document.getElementById("weekEnding").value;
+ if(!endStr){
+   setDefaultWeekEndingSunday();
+   endStr = document.getElementById("weekEnding").value;
+ }
+ const normalizedEnd = formatDateInput(getSundayForDate(endStr));
+ document.getElementById("weekEnding").value = normalizedEnd;
+ endStr = normalizedEnd;
+
+ const entries = getEntries().sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+ const startDate = entries[0]?.date;
+ const today = entries[entries.length-1]?.date;
+ let phaseMsg = "";
+ if(startDate && today){
+   const d1 = new Date(startDate);
+   const d2 = new Date(today);
+   const diffDays = Math.floor((d2 - d1)/(1000*60*60*24));
+   if(diffDays < 14){
+     phaseMsg = " | Phase: Weeks 1–2 (Baseline building)";
+   } else if(diffDays < 42){
+     phaseMsg = " | Phase: Weeks 3–6 (Strength response window)";
+   } else {
+     phaseMsg = " | Phase: Established progression";
+   }
+ }
+
+ const weekEntries = entriesForWeekEnding(entries, endStr);
+
+ if(!weekEntries.length){
+   alert("No entries found for that week.");
+   return;
+ }
+
+ const workouts = weekEntries.filter(e=>e.dayType==="Lift Day").length;
+ const cardioSessions = weekEntries.filter(e=>e.bikeDone==="Yes").length;
+ const cardioMinutes = weekEntries.reduce((a,e)=>a+(parseFloat(e.bikeMinutes)||0),0);
+ const proteinDays = weekEntries.filter(e=>e.protein).length;
+ const waterDays = weekEntries.filter(e=>e.water).length;
+ const sleepDays = weekEntries.filter(e=>e.bed==="Yes").length;
+ const mealsAvg = (weekEntries.reduce((a,e)=>a+(parseFloat(e.mealsCompleted)||0),0)/weekEntries.length).toFixed(1);
+ const scoreObj = scorePeriod(weekEntries);
+
+ document.getElementById("avgWeight").value = avgNum(weekEntries,"weight");
+ document.getElementById("avgWaist").value = avgNum(weekEntries,"waist");
+ document.getElementById("workoutsDone").value = workouts;
+ document.getElementById("cardioDone").value = cardioSessions;
+ document.getElementById("weeklyCardioMinutes").value = cardioMinutes;
+ document.getElementById("weeklyMealsAvg").value = mealsAvg + " / 6";
+ document.getElementById("weeklyProteinDays").value = proteinDays + " / " + weekEntries.length;
+ document.getElementById("weeklyWaterDays").value = waterDays + " / " + weekEntries.length;
+ document.getElementById("weeklySleepDays").value = sleepDays + " / " + weekEntries.length;
+ document.getElementById("weeklyAvgScore").value = scoreObj ? scoreObj.total + " / 100" : "";
+
+ let summary = [];
+ summary.push("Entries logged: " + weekEntries.length);
+ summary.push("Workouts completed: " + workouts);
+ summary.push("Cardio: " + cardioSessions + " sessions / " + cardioMinutes + " total minutes");
+ summary.push("Average meals completed: " + mealsAvg + " / 6");
+ summary.push("Protein goal hit: " + proteinDays + " / " + weekEntries.length + " days");
+ summary.push("Water goal hit: " + waterDays + " / " + weekEntries.length + " days");
+ summary.push("In bed by 11 last night: " + sleepDays + " / " + weekEntries.length + " nights");
+ if(scoreObj) summary.push("Weekly score: " + scoreObj.total + " / 100 (" + scoreLabel(scoreObj.total) + ")");
+ if(avgNum(weekEntries,"weight")) summary.push("Average weight: " + avgNum(weekEntries,"weight") + " lbs");
+ if(avgNum(weekEntries,"waist")) summary.push("Average waist: " + avgNum(weekEntries,"waist") + " inches");
+
+ document.getElementById("weeklyAutoSummary").value = summary.join("\\n");
+
+ let adjustment = "";
+ if(workouts < 3) adjustment += "Try to complete all 3 lift days next week.\\n";
+ if(cardioSessions < workouts) adjustment += "Try to complete bike cardio after each lift day.\\n";
+ if(proteinDays < weekEntries.length) adjustment += "Tighten protein consistency next week.\\n";
+ if(waterDays < weekEntries.length) adjustment += "Tighten water consistency next week.\\n";
+ if(sleepDays < weekEntries.length) adjustment += "Prioritize bed by 11 for recovery.\\n";
+ if(!adjustment) adjustment = "Stay the course. Repeat the same structure next week and keep progressing.";
+ document.getElementById("weeklyAdjust").value = adjustment.trim();
+
+ toast("Weekly review calculated");
+}
+
+function startOfWeek(d){
+ const date = toLocalDate(d);
+ const day = date.getDay();
+ const diff = date.getDate() - day + (day === 0 ? -6 : 1);
+ const out = new Date(date.setDate(diff));
+ out.setHours(0,0,0,0);
+ return out;
+}
+function sameWeek(dateStr, refStr){
+ if(!dateStr || !refStr) return false;
+ const d = toLocalDate(dateStr);
+ const s = startOfWeek(refStr);
+ const e = new Date(s); e.setDate(s.getDate()+7);
+ return d >= s && d < e;
+}
+function sameMonth(dateStr, refStr){
+ if(!dateStr || !refStr) return false;
+ const d = new Date(dateStr + "T00:00:00");
+ const r = new Date(refStr + "T00:00:00");
+ return d.getFullYear() === r.getFullYear() && d.getMonth() === r.getMonth();
+}
+function scoreSingleEntry(e){
+ let workoutCardio = 0;
+ if(e.dayType === "Lift Day"){
+   const hasWorkout = (e.exercises||[]).some(x => parseResistance(x.resistance)>0 || repsTotal(x)>0);
+   workoutCardio += hasWorkout ? 18 : 0;
+   workoutCardio += e.bikeDone === "Yes" ? 12 : 0;
+ } else {
+   workoutCardio += (e.steps || e.bikeDone === "Yes") ? 30 : 15;
+ }
+ const meals = Math.min(20, ((parseFloat(e.mealsCompleted)||0)/5)*20);
+ const protein = e.protein ? 15 : 0;
+ const water = e.water ? 10 : 0;
+ const sleep = e.bed === "Yes" ? 10 : 0;
+ const tracking = (e.weight ? 5 : 0) + (e.waist ? 5 : 0) + (e.notes ? 5 : 0);
+ const total = Math.round(workoutCardio + meals + protein + water + sleep + tracking);
+ return {
+   workoutCardio: Math.round(workoutCardio),
+   meals: Math.round(meals),
+   protein,
+   water,
+   sleep,
+   tracking,
+   total: Math.min(100,total)
+ };
+}
+function scorePeriod(entries){
+ if(!entries.length) return null;
+ const scores = entries.map(scoreSingleEntry);
+ const avg = key => Math.round(scores.reduce((a,s)=>a+s[key],0)/scores.length);
+ return {
+   entries: entries.length,
+   workoutCardio: avg("workoutCardio"),
+   meals: avg("meals"),
+   protein: avg("protein"),
+   water: avg("water"),
+   sleep: avg("sleep"),
+   tracking: avg("tracking"),
+   total: avg("total")
+ };
+}
+function scoreLabel(score){
+ if(score >= 90) return "Excellent";
+ if(score >= 80) return "Strong";
+ if(score >= 70) return "Good";
+ if(score >= 60) return "Needs attention";
+ return "Off track";
+}
+function setScore(metricId, barId, textId, periodScore){
+ if(!periodScore){
+   document.getElementById(metricId).innerText = "—";
+   document.getElementById(barId).style.width = "0%";
+   document.getElementById(textId).innerText = "No entries yet.";
+   return;
+ }
+ document.getElementById(metricId).innerText = periodScore.total + "/100";
+ document.getElementById(barId).style.width = periodScore.total + "%";
+ document.getElementById(textId).innerText = scoreLabel(periodScore.total) + " • " + periodScore.entries + " entr" + (periodScore.entries===1?"y":"ies");
+}
+function updateScorecards(entries){
+ const sorted = [...entries].sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+ const latest = sorted[sorted.length-1];
+ const entryScore = latest ? {...scoreSingleEntry(latest), entries:1} : null;
+ const ref = latest ? latest.date : null;
+ const weekEntries = ref ? sorted.filter(e=>sameWeek(e.date, ref)) : [];
+ const monthEntries = ref ? sorted.filter(e=>sameMonth(e.date, ref)) : [];
+ const weekScore = scorePeriod(weekEntries);
+ const monthScore = scorePeriod(monthEntries);
+ const lifeScore = scorePeriod(sorted);
+
+ setScore("scoreEntry","barScoreEntry","scoreEntryText",entryScore);
+ setScore("scoreWeek","barScoreWeek","scoreWeekText",weekScore);
+ setScore("scoreMonth","barScoreMonth","scoreMonthText",monthScore);
+ setScore("scoreLife","barScoreLife","scoreLifeText",lifeScore);
+
+ const tb = document.querySelector("#scoreBreakdown tbody");
+ if(!tb) return;
+ tb.innerHTML = "";
+ const rows = [
+   ["Current Entry", entryScore],
+   ["This Week", weekScore],
+   ["This Month", monthScore],
+   ["Lifetime", lifeScore]
+ ];
+ rows.forEach(([name,s])=>{
+   const tr = document.createElement("tr");
+   if(!s){
+     tr.innerHTML = `<td>${name}</td><td colspan="8">No entries yet</td>`;
+   } else {
+     tr.innerHTML = `<td>${name}</td><td>${s.entries}</td><td>${s.workoutCardio}/30</td><td>${s.meals}/20</td><td>${s.protein}/15</td><td>${s.water}/10</td><td>${s.sleep}/10</td><td>${s.tracking}/15</td><td><b>${s.total}/100</b></td>`;
+   }
+   tb.appendChild(tr);
+ });
+}
+
+
+function resizeCanvas(canvas){
+ const rect = canvas.getBoundingClientRect();
+ const dpr = window.devicePixelRatio || 1;
+ canvas.width = Math.max(300, Math.floor(rect.width * dpr));
+ canvas.height = Math.floor(260 * dpr);
+ const ctx = canvas.getContext("2d");
+ ctx.setTransform(dpr,0,0,dpr,0,0);
+ return {ctx, w: rect.width, h: 260};
+}
+function drawLineChart(canvasId, points, title, ySuffix){
+ const canvas = document.getElementById(canvasId);
+ if(!canvas) return;
+ const {ctx,w,h} = resizeCanvas(canvas);
+ ctx.clearRect(0,0,w,h);
+ ctx.font = "12px Arial";
+ ctx.fillStyle = "#555";
+ if(!points.length){
+   ctx.fillText("No data yet", 14, 28);
+   return;
+ }
+ const pad = {l:42,r:14,t:20,b:42};
+ const vals = points.map(p=>p.value).filter(v=>!isNaN(v));
+ let min = Math.min(...vals), max = Math.max(...vals);
+ if(min===max){ min -= 1; max += 1; }
+ const xFor = i => pad.l + (points.length===1 ? 0 : i*(w-pad.l-pad.r)/(points.length-1));
+ const yFor = v => pad.t + (max-v)*(h-pad.t-pad.b)/(max-min);
+
+ // axes
+ ctx.strokeStyle="#d7d7dc"; ctx.lineWidth=1;
+ ctx.beginPath(); ctx.moveTo(pad.l,pad.t); ctx.lineTo(pad.l,h-pad.b); ctx.lineTo(w-pad.r,h-pad.b); ctx.stroke();
+
+ // y labels
+ ctx.fillStyle="#555";
+ ctx.fillText(max.toFixed(1)+ySuffix, 4, pad.t+4);
+ ctx.fillText(min.toFixed(1)+ySuffix, 4, h-pad.b);
+
+ // line
+ ctx.strokeStyle="#632240"; ctx.lineWidth=3;
+ ctx.beginPath();
+ points.forEach((p,i)=>{
+   const x=xFor(i), y=yFor(p.value);
+   if(i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+ });
+ ctx.stroke();
+
+ // dots
+ ctx.fillStyle="#632240";
+ points.forEach((p,i)=>{
+   const x=xFor(i), y=yFor(p.value);
+   ctx.beginPath(); ctx.arc(x,y,4,0,Math.PI*2); ctx.fill();
+ });
+
+ // last value label
+ const last = points[points.length-1];
+ ctx.fillStyle="#081f2c";
+ ctx.font="bold 13px Arial";
+ ctx.fillText("Latest: "+last.value.toFixed(1)+ySuffix, pad.l, 16);
+
+ // x labels sparse
+ ctx.font="11px Arial"; ctx.fillStyle="#555";
+ const first = points[0], lastP = points[points.length-1];
+ ctx.fillText(first.date || "", pad.l, h-16);
+ const txt = lastP.date || "";
+ ctx.fillText(txt, Math.max(pad.l, w-pad.r-70), h-16);
+}
+function entryScoreForChart(e){
+ return scoreSingleEntry(e).total;
+}
+function renderAllCharts(){
+ const entries = getEntries().sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+ const startDate = entries[0]?.date;
+ const today = entries[entries.length-1]?.date;
+ let phaseMsg = "";
+ if(startDate && today){
+   const d1 = new Date(startDate);
+   const d2 = new Date(today);
+   const diffDays = Math.floor((d2 - d1)/(1000*60*60*24));
+   if(diffDays < 14){
+     phaseMsg = " | Phase: Weeks 1–2 (Baseline building)";
+   } else if(diffDays < 42){
+     phaseMsg = " | Phase: Weeks 3–6 (Strength response window)";
+   } else {
+     phaseMsg = " | Phase: Established progression";
+   }
+ }
+
+
+ const weightPoints = entries.filter(e=>e.weight).map(e=>({date:e.date,value:parseFloat(e.weight)})).filter(p=>!isNaN(p.value));
+ const waistPoints = entries.filter(e=>e.waist).map(e=>({date:e.date,value:parseFloat(e.waist)})).filter(p=>!isNaN(p.value));
+ const scorePoints = entries.map(e=>({date:e.date,value:entryScoreForChart(e)})).filter(p=>!isNaN(p.value));
+
+ drawLineChart("weightChart", weightPoints, "Weight", " lb");
+ drawLineChart("waistChart", waistPoints, "Waist", " in");
+ drawLineChart("scoreChart", scorePoints, "Score", "");
+
+ const ex = document.getElementById("strengthExercise")?.value || "Chest Press";
+ const strengthPoints = entries.map(e=>{
+   const x = (e.exercises||[]).find(y=>y.exercise===ex);
+   if(!x) return null;
+   let val = ex==="Vacuum Plank" ? Math.max(...[x.set1,x.set2,x.set3].map(v=>parseFloat(v)).filter(v=>!isNaN(v))) : parseResistance(x.resistance);
+   if(!isFinite(val) || val<=0) return null;
+   return {date:e.date,value:val};
+ }).filter(Boolean);
+ drawLineChart("strengthChart", strengthPoints, ex, ex==="Vacuum Plank" ? " sec" : " lb");
+
+ const volEx = document.getElementById("volumeExercise")?.value || "Chest Press";
+ const volumePoints = entries.map(e=>{
+   const x = (e.exercises||[]).find(y=>y.exercise===volEx);
+   if(!x) return null;
+   const val = parseFloat(x.volume)||0;
+   if(!isFinite(val) || val<=0) return null;
+   return {date:e.date,value:val};
+ }).filter(Boolean);
+ drawLineChart("volumeChart", volumePoints, volEx + " Volume", volEx==="Vacuum Plank" ? " sec" : " lbs");
+
+}
+function savePhoto(inputId, storageKey){
+ const input = document.getElementById(inputId);
+ const file = input.files && input.files[0];
+ if(!file) return;
+ const reader = new FileReader();
+ reader.onload = function(evt){
+   const img = new Image();
+   img.onload = function(){
+     const canvas = document.createElement("canvas");
+     const maxDim = 1200;
+     let w = img.width, h = img.height;
+     if(w > h && w > maxDim){ h = Math.round(h * maxDim / w); w = maxDim; }
+     else if(h >= w && h > maxDim){ w = Math.round(w * maxDim / h); h = maxDim; }
+     canvas.width = w; canvas.height = h;
+     const ctx = canvas.getContext("2d");
+     ctx.drawImage(img,0,0,w,h);
+     const data = canvas.toDataURL("image/jpeg",0.78);
+     try{
+       localStorage.setItem(storageKey,data);
+       loadPhotos();
+       toast("Photo saved");
+     }catch(e){
+       alert("Photo was too large to save. Try a smaller image or screenshot.");
+     }
+   };
+   img.src = evt.target.result;
+ };
+ reader.readAsDataURL(file);
+}
+function loadPhotos(){
+ const first = localStorage.getItem("firstPhoto");
+ const recent = localStorage.getItem("recentPhoto");
+ const firstImg = document.getElementById("firstPhotoPreview");
+ const recentImg = document.getElementById("recentPhotoPreview");
+ if(firstImg) firstImg.src = first || "";
+ if(recentImg) recentImg.src = recent || "";
+}
+function deletePhoto(storageKey){
+ if(confirm("Delete this saved photo?")){
+   localStorage.removeItem(storageKey);
+   loadPhotos();
+   toast("Photo deleted");
+ }
+}
+
+
+function getExerciseStrengthTotal(entry){
+ let total = 0;
+ (entry.exercises||[]).forEach(x=>{
+   if(x.exercise !== "Vacuum Plank") total += parseResistance(x.resistance);
+ });
+ return total;
+}
+function getLiftEntries(entries){
+ return entries.filter(e => e.dayType === "Lift Day" && (e.exercises||[]).some(x=>parseResistance(x.resistance)>0 || repsTotal(x)>0));
+}
+function avg(arr){ return arr.length ? arr.reduce((a,b)=>a+b,0)/arr.length : 0; }
+function avgJoint(entries){
+ const vals = entries.map(e=>parseFloat(e.joint)).filter(v=>!isNaN(v));
+ return avg(vals);
+}
+function avgSleepHours(entries){
+ const vals = entries.map(e=>parseFloat(e.sleepHours)).filter(v=>!isNaN(v));
+ return avg(vals);
+}
+function trend(vals){
+ if(vals.length < 2) return 0;
+ return vals[vals.length-1] - vals[0];
+}
+function setSignal(kind, main, sub){
+ const bar = document.getElementById("performanceSignal");
+ const mainEl = document.getElementById("signalMain");
+ const subEl = document.getElementById("signalSub");
+ if(!bar || !mainEl || !subEl) return;
+ bar.className = "signalBar " + kind;
+ mainEl.innerText = main;
+ subEl.innerText = sub;
+}
+function updatePerformanceSignal(){
+ const entries = getEntries().sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+ const startDate = entries[0]?.date;
+ const today = entries[entries.length-1]?.date;
+ let phaseMsg = "";
+ if(startDate && today){
+   const d1 = new Date(startDate);
+   const d2 = new Date(today);
+   const diffDays = Math.floor((d2 - d1)/(1000*60*60*24));
+   if(diffDays < 14){
+     phaseMsg = " | Phase: Weeks 1–2 (Baseline building)";
+   } else if(diffDays < 42){
+     phaseMsg = " | Phase: Weeks 3–6 (Strength response window)";
+   } else {
+     phaseMsg = " | Phase: Established progression";
+   }
+ }
+
+ if(entries.length < 2){
+   setSignal("signalInfo","🔵 BUILDING BASELINE – STAY CONSISTENT","After a few entries, this will flag TRT response, fatigue, recomposition, and consistency trends.");
+   return;
+ }
+
+ const recent = entries.slice(-7);
+ const latest = entries[entries.length-1];
+ const recentScores = recent.map(e=>scoreSingleEntry(e).total);
+ const scoreTrend = trend(recentScores);
+
+ const liftEntries = getLiftEntries(entries);
+ const recentLifts = liftEntries.slice(-3);
+ const strengthTotals = recentLifts.map(getExerciseStrengthTotal);
+ const strengthTrend = trend(strengthTotals);
+ const volumeTotals = recentLifts.map(e=>(e.exercises||[]).reduce((a,x)=>a+(parseFloat(x.volume)||0),0));
+ const volumeTrend = trend(volumeTotals);
+
+ const recentJoint = avgJoint(recent);
+ const olderJoint = avgJoint(entries.slice(Math.max(0, entries.length-14), Math.max(0, entries.length-7)));
+ const jointUp = olderJoint && recentJoint - olderJoint >= 1.5;
+
+ const recentSleep = avgSleepHours(recent);
+ const sleepLow = recentSleep && recentSleep < 6.5;
+
+ const tooHeavyCount = recentLifts.reduce((a,e)=>a+(e.exercises||[]).filter(x=>(x.notes||"").includes("Too Heavy")).length,0);
+ const increaseMarks = recentLifts.reduce((a,e)=>a+(e.exercises||[]).filter(x=>x.up).length,0);
+
+ const weights = entries.filter(e=>e.weight).map(e=>parseFloat(e.weight)).filter(v=>!isNaN(v));
+ const waists = entries.filter(e=>e.waist).map(e=>parseFloat(e.waist)).filter(v=>!isNaN(v));
+ const weightChange = weights.length >= 2 ? weights[weights.length-1] - weights[0] : 0;
+ const waistChange = waists.length >= 2 ? waists[waists.length-1] - waists[0] : 0;
+
+ const proteinRate = recent.length ? recent.filter(e=>e.protein).length / recent.length : 0;
+ const waterRate = recent.length ? recent.filter(e=>e.water).length / recent.length : 0;
+ const sleepRate = recent.length ? recent.filter(e=>e.bed==="Yes").length / recent.length : 0;
+
+ // Priority order: fatigue risk first, then TRT/strength response, recomposition, strong progress, consistency
+ if((strengthTrend < -10 && (sleepLow || jointUp)) || tooHeavyCount >= 2){
+   setSignal("signalBad","⚠️ FATIGUE BUILDING","Recent strength/reps are slipping or too-heavy flags are showing. Hold weight next session and prioritize sleep, water, and joint recovery."+phaseMsg);
+   return;
+ }
+
+ if(recentLifts.length >= 3 && (strengthTrend > 10 || volumeTrend > 500) && increaseMarks >= 2 && !sleepLow && !jointUp){
+   setSignal("signalGood","⬆️ TRT / STRENGTH RESPONSE SIGNAL","Strength or total volume is trending up across recent lift entries with multiple increase markers and no major recovery warning."+phaseMsg);
+   return;
+ }
+
+ if(waists.length >= 2 && waistChange < -0.25 && weightChange >= -2){
+   setSignal("signalGood","📉 FAT LOSS / RECOMP SIGNAL","Waist is trending down while weight is stable or not dropping sharply. That is a strong body recomposition pattern."+phaseMsg);
+   return;
+ }
+
+ if(scoreTrend >= 8 && increaseMarks >= 1){
+   setSignal("signalGood","🔥 STRONG PROGRESSION","Score and workout progression are moving in the right direction. Stay the course and follow the next-workout recommendations."+phaseMsg);
+   return;
+ }
+
+ if(proteinRate < .7 || waterRate < .7 || sleepRate < .6){
+   setSignal("signalWarn","⚠️ CONSISTENCY DROP","Protein, water, or bed-by-11 consistency is slipping. Tighten the basics before adding more intensity."+phaseMsg);
+   return;
+ }
+
+ setSignal("signalInfo","🔵 BUILDING BASELINE – STAY CONSISTENT","No major trend yet. This is normal early. Stay consistent and let the system build your baseline."+phaseMsg);
+}
+
+
+function pct(n,d){return d?Math.round(100*n/d):0;}
+function lastN(arr,n){return arr.slice(Math.max(0,arr.length-n));}
+function liftsPerWeek(entries){
+  const byWeek={};
+  entries.forEach(e=>{
+    const d=new Date(e.date); const wk = d.getFullYear()+"-"+Math.ceil((d.getMonth()*30+d.getDate())/7);
+    byWeek[wk]=byWeek[wk]||{lift:0,cardio:0};
+    if(e.dayType==="Lift Day") byWeek[wk].lift++;
+    if(e.bikeDone==="Yes") byWeek[wk].cardio++;
+  });
+  const weeks=Object.values(byWeek);
+  const recent=lastN(weeks,2);
+  return {
+    lift: Math.round(recent.reduce((a,w)=>a+w.lift,0)/Math.max(1,recent.length)),
+    cardio: Math.round(recent.reduce((a,w)=>a+w.cardio,0)/Math.max(1,recent.length))
+  };
+}
+function proteinRate(entries){ return entries.length ? entries.filter(e=>e.protein).length/entries.length : 0; }
+function sleepAvg(entries){
+  const v=entries.map(e=>parseFloat(e.sleepHours)).filter(x=>!isNaN(x));
+  return v.length? v.reduce((a,b)=>a+b,0)/v.length : 0;
+}
+function strengthVolumeTrend(entries){
+  const lifts = entries.filter(e=>e.dayType==="Lift Day");
+  const recent = lastN(lifts,3);
+  const vols = recent.map(e=>(e.exercises||[]).reduce((a,x)=>a+(parseFloat(x.volume)||0),0));
+  if(vols.length<2) return 0;
+  return vols[vols.length-1]-vols[0];
+}
+function waistTrend(entries){
+  const v=entries.filter(e=>e.waist).map(e=>parseFloat(e.waist)).filter(x=>!isNaN(x));
+  if(v.length<2) return 0;
+  return v[v.length-1]-v[0];
+}
+function generatePerformancePlan(){
+  const entries = getEntries().sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+  const recent = lastN(entries,7);
+
+  const freq = liftsPerWeek(entries);
+  const prot = proteinRate(recent);
+  const sleep = sleepAvg(recent);
+  const volTrend = strengthVolumeTrend(entries);
+  const waistChg = waistTrend(entries);
+
+  const rows=[];
+  // Training
+  if(freq.lift<3) rows.push(["Training","⚠ Behind","Add 1 lift day this week"]);
+  else rows.push(["Training","✓ On Target","Maintain 3 lift days"]);
+
+  // Strength/Volume
+  if(volTrend < -200) rows.push(["Strength/Volume","⚠ Declining","Do NOT increase weight; hold and fix recovery"]);
+  else if(volTrend > 200) rows.push(["Strength/Volume","✓ Improving","Follow next-workout increases"]);
+  else rows.push(["Strength/Volume","• Flat","Hold and build reps"]);
+
+  // Cardio
+  if(freq.cardio<3) rows.push(["Cardio","⚠ Low","Add 1–2 bike sessions (20 min)"]);
+  else rows.push(["Cardio","✓ On Target","Maintain cardio"]);
+
+  // Recovery
+  if(sleep && sleep<6.5) rows.push(["Recovery","⚠ Low sleep","Get to bed before 11 PM ≥4 nights"]);
+  else rows.push(["Recovery","✓ OK","Maintain sleep"]);
+
+  // Nutrition
+  if(prot<0.7) rows.push(["Nutrition","⚠ Low protein","Lock breakfast + dinner protein daily"]);
+  else rows.push(["Nutrition","✓ On Target","Maintain protein"]);
+
+  // Fat loss
+  if(waistChg>=0) rows.push(["Fat Loss","⚠ Not improving","Add 1 cardio session"]);
+  else rows.push(["Fat Loss","✓ Improving","Stay the course"]);
+
+  // Render
+  const tb = document.querySelector("#perfTable tbody");
+  tb.innerHTML="";
+  rows.forEach(r=>{
+    const tr=document.createElement("tr");
+    tr.innerHTML = `<td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td>`;
+    tb.appendChild(tr);
+  });
+
+  // Top 3 priorities
+  const priorities=[];
+  rows.forEach(r=>{
+    if(r[1].includes("⚠")) priorities.push(r[2]);
+  });
+  const top = priorities.slice(0,3);
+  const ol = document.getElementById("top3");
+  ol.innerHTML="";
+  top.forEach(t=>{
+    const li=document.createElement("li"); li.textContent=t; ol.appendChild(li);
+  });
+  if(!top.length){
+    ["Maintain current plan","Follow next-workout increases","Keep consistency"].forEach(t=>{
+      const li=document.createElement("li"); li.textContent=t; ol.appendChild(li);
+    });
+  }
+}
+
+function clearForm(){
+ document.querySelectorAll("input").forEach(i=>{if(i.type==="checkbox")i.checked=false;else if(i.type!=="date")i.value=""});
+ document.querySelectorAll("select.repSelect").forEach(s=>s.value="");
+ document.querySelectorAll(".rodCheck,.presetCheck").forEach(c=>c.checked=false);
+ document.querySelectorAll(".rodTile,.presetTile").forEach(b=>b.classList.remove("selected"));
+ document.querySelectorAll(".rodTotal span").forEach(s=>s.innerText="0");
+ document.querySelectorAll(".status").forEach(s=>{s.className="status";s.innerText="—";});
+ document.querySelectorAll("textarea").forEach(t=>t.value=""); document.getElementById("bikeDone").value="No"; document.getElementById("bed").value="No";
+}
+function clearAllEntries(){if(confirm("Delete all saved entries and weekly reviews?")){localStorage.removeItem("fitnessV2Entries");localStorage.removeItem("fitnessV2Weekly");renderEntries();toast("Deleted")}}
+function exportCSV(){
+ const entries=getEntries(); if(!entries.length){alert("No entries to export.");return}
+ const rows=[["Date","Day Type","Weight","Waist","Energy","Joint Pain","Sleep Hours (Last Night)","In Bed by 11 (Last Night)","Bike Done","Bike Minutes","Bike Level","Bike RPM","Meals","Protein","Water","Steps","No Junk","Notes"]];
+ entries.forEach(e=>{
+  rows.push([e.date,e.dayType,e.weight,e.waist,e.energy,e.joint,e.sleepHours,e.bed,e.bikeDone,e.bikeMinutes,e.bikeLevel,e.bikeRpm,e.mealsCompleted,e.protein,e.water,e.steps,e.noJunk,(e.notes||"").replace(/\n/g," ")]);
+  (e.exercises||[]).forEach(x=>rows.push([e.date,x.exercise,x.resistance,x.set1,x.set2,x.set3,x.set4,x.up?"UP":"",x.notes]));
+ });
+ const csv=rows.map(r=>r.map(v=>`"${String(v??"").replace(/"/g,'""')}"`).join(",")).join("\n");
+ const blob=new Blob([csv],{type:"text/csv"}), url=URL.createObjectURL(blob), a=document.createElement("a");
+ a.href=url;a.download="jeff_fitness_tracker_v2_export.csv";document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+}
+setDefaultWeekEndingSunday();
+renderEntries();
+</script>
+
+
+</body></html>
